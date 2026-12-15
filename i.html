@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Old AC Buyer in Mumbai | Sell Used AC with Doorstep Pickup – acbuyer.in</title>
+  <meta name="description" content="Sell your old, used, damaged or non-working AC in Mumbai. Doorstep pickup in Kurla East, Central Mumbai & Western Suburbs. Call 9137292443 for instant quote.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://www.acbuyer.in/">
+
+  <meta property="og:title" content="Old AC Buyer in Mumbai | Sell Used AC – acbuyer.in">
+  <meta property="og:description" content="Sell your old AC at the best price. Doorstep pickup across Mumbai, including Kurla East, Central Mumbai and Western Suburbs.">
+  <meta property="og:image" content="https://images.pexels.com/photos/5463580/pexels-photo-5463580.jpeg?auto=compress&cs=tinysrgb&w=1200">
+  <meta property="og:url" content="https://www.acbuyer.in/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/logo.png" type="image/png">
+
+  <style>
+    /* ===== ROOT ===== */
+    :root {
+      --primary: #1455C0;
+      --navy: #0B1930;
+      --white: #FFFFFF;
+      --light-bg: #F5F8FC;
+      --cta: #FF7139;
+      --text: #263449;
+      --text-light: #5a6a7e;
+      --radius: 12px;
+      --shadow: 0 8px 30px rgba(11, 25, 48, 0.08);
+      --shadow-hover: 0 12px 40px rgba(11, 25, 48, 0.15);
+      --transition: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      --font: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font);
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    h1, h2, h3, h4 { line-height: 1.2; color: var(--navy); }
+    h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+    h2 { font-size: clamp(1.6rem, 3.5vw, 2.5rem); }
+    h3 { font-size: 1.2rem; }
+    p { color: var(--text-light); }
+    .container { width: min(1200px, 90%); margin-inline: auto; }
+
+    /* ===== BUTTONS ===== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.85rem 1.8rem;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: var(--transition);
+      text-align: center;
+      gap: 0.5rem;
+    }
+    .btn-cta {
+      background: var(--cta);
+      color: var(--white);
+      border-color: var(--cta);
+    }
+    .btn-cta:hover {
+      background: #e8602a;
+      border-color: #e8602a;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(255, 113, 57, 0.35);
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--white);
+    }
+    .btn-primary:hover { background: #0f4499; transform: translateY(-2px); }
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border-color: var(--white);
+    }
+    .btn-outline:hover { background: var(--white); color: var(--navy); }
+    .btn-sm { padding: 0.55rem 1.2rem; font-size: 0.85rem; }
+    .btn-block { width: 100%; }
+
+    /* ===== HEADER ===== */
+    .site-header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 2px 20px rgba(0,0,0,0.06);
+      transition: var(--transition);
+    }
+    .site-header.scrolled { background: var(--white); box-shadow: 0 4px 24px rgba(0,0,0,0.1); }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      gap: 1rem;
+    }
+    .logo { display: flex; align-items: center; gap: 0.5rem; font-size: 1.2rem; font-weight: 700; color: var(--navy); }
+    .logo-icon { font-size: 1.6rem; color: var(--primary); }
+    .logo-text strong { color: var(--primary); }
+    .main-nav ul { display: flex; gap: 1.8rem; }
+    .main-nav a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text);
+      position: relative;
+      padding: 0.3rem 0;
+    }
+    .main-nav a::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0;
+      width: 0; height: 2px;
+      background: var(--primary);
+      transition: var(--transition);
+    }
+    .main-nav a:hover::after,
+    .main-nav a.active::after { width: 100%; }
+    .header-cta { padding: 0.6rem 1.4rem; font-size: 0.85rem; }
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 4px;
+    }
+    .hamburger span {
+      width: 24px; height: 2.5px;
+      background: var(--navy);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      position: relative;
+      min-height: 650px;
+      display: flex;
+      align-items: center;
+      margin-top: 72px;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('img/ac-maintainance.png');
+      background-size: cover;
+      background-position: center;
+      animation: heroZoom 20s ease-in-out infinite alternate;
+    }
+    @keyframes heroZoom {
+      from { transform: scale(1); }
+      to { transform: scale(1.08); }
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(105deg, rgba(11,25,48,0.85) 0%, rgba(11,25,48,0.55) 50%, rgba(11,25,48,0.25) 100%);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      color: var(--white);
+      max-width: 680px;
+      padding: 4rem 0;
+    }
+    .hero-content h1 { color: var(--white); margin-bottom: 1.2rem; }
+    .hero-content p { color: rgba(255,255,255,0.9); font-size: 1.15rem; margin-bottom: 2rem; max-width: 560px; }
+    .hero-buttons { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 2.5rem; }
+    .trust-indicators { display: flex; flex-wrap: wrap; gap: 1rem 2rem; }
+    .trust-indicators li { color: rgba(255,255,255,0.9); font-size: 0.9rem; display: flex; align-items: center; gap: 0.3rem; }
+
+    /* ===== SECTIONS ===== */
+    .section { padding: 5rem 0; }
+    .section-label {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--primary);
+      margin-bottom: 0.6rem;
+    }
+    .section-header { text-align: center; max-width: 600px; margin: 0 auto 3rem; }
+    .section-header p { margin-top: 0.8rem; }
+
+    /* ===== ABOUT ===== */
+    .about-section { background: var(--light-bg); }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .about-image img {
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+    }
+    .about-content h2 { margin-bottom: 1.2rem; }
+    .about-content p { margin-bottom: 1rem; }
+    .business-badges { display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 1.5rem 0; }
+    .badge {
+      background: var(--white);
+      border: 1px solid #dce6f5;
+      padding: 0.4rem 1rem;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    /* ===== AC CARDS ===== */
+    .ac-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.8rem;
+    }
+    .ac-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+    .ac-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-hover); }
+    .ac-card-img { overflow: hidden; height: 220px; }
+    .ac-card-img img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    .ac-card:hover .ac-card-img img { transform: scale(1.06); }
+    .ac-card-body { padding: 1.5rem; flex: 1; display: flex; flex-direction: column; }
+    .ac-card-body h3 { margin-bottom: 0.6rem; }
+    .ac-card-body p { font-size: 0.9rem; margin-bottom: 1.2rem; flex: 1; }
+
+    /* ===== HOW IT WORKS ===== */
+    .how-section { background: var(--navy); }
+    .how-section h2, .how-section h3 { color: var(--white); }
+    .how-section .section-label { color: var(--cta); }
+    .how-section p { color: rgba(255,255,255,0.7); }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+    .step {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      background: rgba(255,255,255,0.05);
+      border-radius: var(--radius);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .step-num {
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      background: var(--cta);
+      color: var(--white);
+      font-size: 1.4rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.2rem;
+    }
+    .step h3 { margin-bottom: 0.6rem; }
+
+    /* ===== WHY CHOOSE US ===== */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .why-item {
+      background: var(--light-bg);
+      padding: 1.8rem;
+      border-radius: var(--radius);
+      transition: var(--transition);
+    }
+    .why-item:hover { background: var(--white); box-shadow: var(--shadow); transform: translateY(-4px); }
+    .why-icon { font-size: 2rem; display: block; margin-bottom: 1rem; }
+    .why-item h3 { margin-bottom: 0.5rem; font-size: 1.05rem; }
+    .why-item p { font-size: 0.9rem; }
+
+    /* ===== SERVICE AREAS ===== */
+    .service-section { background: var(--light-bg); }
+    .service-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .service-image img {
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      height: 400px;
+      object-fit: cover;
+      width: 100%;
+    }
+    .area-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.6rem 2rem;
+      margin: 1.5rem 0 2rem;
+    }
+    .area-list li {
+      font-weight: 500;
+      padding-left: 1.4rem;
+      position: relative;
+    }
+    .area-list li::before {
+      content: '📍';
+      position: absolute;
+      left: 0;
+      font-size: 0.8rem;
+    }
+/* ===== CONTACT DETAILS BOX ===== */
+.contact-details-box {
+  background: var(--white);
+  padding: 2.5rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border-top: 4px solid var(--primary);
+}
+.contact-details-box h2 { margin-bottom: 0.6rem; }
+.contact-details-box > p { margin-bottom: 1.8rem; }
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin-bottom: 2rem;
+}
+.contact-item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid #eef2f8;
+}
+.contact-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+.contact-icon {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: rgba(20, 85, 192, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+.contact-label {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-light);
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+.contact-value {
+  display: block;
+  font-size: 0.98rem;
+  color: var(--navy);
+  font-weight: 500;
+  line-height: 1.5;
+}
+a.contact-value:hover { color: var(--primary); }
+
+.contact-buttons {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+/* Optional: make the image stretch to match the contact box height */
+@media (min-width: 993px) {
+  .contact-grid { align-items: stretch; }
+  .contact-image,
+  .contact-image img { height: 100%; min-height: 520px; }
+}
+    /* ===== REGISTRATION ===== */
+    .registration-section { background: var(--white); }
+    .registration-card {
+      background: linear-gradient(135deg, var(--navy) 0%, #162a4a 100%);
+      color: var(--white);
+      border-radius: var(--radius);
+      padding: 3rem;
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .reg-badge {
+      display: inline-block;
+      background: var(--cta);
+      color: var(--white);
+      padding: 0.4rem 1.2rem;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 1.2rem;
+    }
+    .registration-card h2 { color: var(--white); margin-bottom: 0.5rem; }
+    .registration-card > p { color: rgba(255,255,255,0.8); margin-bottom: 2rem; }
+    .reg-details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem;
+      text-align: left;
+      margin-bottom: 2rem;
+    }
+    .reg-details div {
+      background: rgba(255,255,255,0.08);
+      padding: 0.8rem 1rem;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.12);
+    }
+    .reg-details span { display: block; font-size: 0.75rem; color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 0.06em; }
+    .reg-details strong { font-size: 0.95rem; color: var(--white); }
+
+    /* ===== CONTACT ===== */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+    .contact-image img {
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      height: 520px;
+      object-fit: cover;
+      width: 100%;
+    }
+    .contact-form-wrap h2 { margin-bottom: 0.6rem; }
+    .contact-form-wrap > p { margin-bottom: 1.5rem; }
+    .form-group { margin-bottom: 1.1rem; }
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+      color: var(--navy);
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      border: 1.5px solid #dce6f5;
+      border-radius: 8px;
+      font-family: var(--font);
+      font-size: 0.95rem;
+      color: var(--text);
+      background: var(--white);
+      transition: border-color 0.2s;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(20,85,192,0.12);
+    }
+    .form-group input.error,
+    .form-group select.error { border-color: #e74c3c; }
+    .error-msg { color: #e74c3c; font-size: 0.78rem; margin-top: 0.3rem; display: none; }
+    .error-msg.show { display: block; }
+
+    /* ===== FOOTER ===== */
+    .site-footer { background: var(--navy); color: rgba(255,255,255,0.8); padding: 3.5rem 0 1.5rem; }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 3rem;
+      margin-bottom: 2.5rem;
+    }
+    .site-footer h3, .site-footer h4 { color: var(--white); margin-bottom: 0.8rem; }
+    .site-footer ul li { margin-bottom: 0.4rem; }
+    .site-footer a:hover { color: var(--cta); }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 1.2rem;
+      text-align: center;
+      font-size: 0.85rem;
+    }
+
+    /* ===== FLOATING ===== */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px; left: 24px;
+      z-index: 999;
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      background: #25D366;
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      box-shadow: 0 6px 20px rgba(37,211,102,0.4);
+      transition: var(--transition);
+    }
+    .whatsapp-float:hover { transform: scale(1.1); }
+    .back-to-top {
+      position: fixed;
+      bottom: 24px; right: 24px;
+      z-index: 999;
+      width: 48px; height: 48px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: var(--white);
+      border: none;
+      font-size: 1.2rem;
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transition: var(--transition);
+      box-shadow: 0 4px 16px rgba(20,85,192,0.35);
+    }
+    .back-to-top.visible { opacity: 1; visibility: visible; }
+    .back-to-top:hover { background: #0f4499; transform: translateY(-3px); }
+
+    /* ===== REVEAL ===== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 992px) {
+      .about-grid, .service-grid, .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .ac-grid { grid-template-columns: repeat(2, 1fr); }
+      .why-grid { grid-template-columns: repeat(2, 1fr); }
+      .steps-grid { grid-template-columns: 1fr; max-width: 420px; margin: 0 auto; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .main-nav { display: none; }
+      .hamburger { display: flex; }
+      .header-cta { display: none; }
+      .main-nav.open {
+        display: block;
+        position: absolute;
+        top: 72px; left: 0; right: 0;
+        background: var(--white);
+        padding: 1.5rem;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      }
+      .main-nav.open ul { flex-direction: column; gap: 1rem; }
+    }
+    @media (max-width: 600px) {
+      .hero { min-height: 600px; }
+      .hero-content { padding: 3rem 0; }
+      .ac-grid, .why-grid { grid-template-columns: 1fr; }
+      .reg-details { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .about-image img, .service-image img, .contact-image img { height: 280px; }
+      .area-list { grid-template-columns: 1fr; }
+      .registration-card { padding: 2rem 1.5rem; }
+    }
+    .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #0A192F;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.logo-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.logo-text {
+    white-space: nowrap;
+    letter-spacing: 0.5px;
+}
+
+.logo-text strong {
+    color: #1A5FCE;
+}
+  </style>
+
+  <!-- LocalBusiness Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "RAJU ENTERPRISE & OLD AC BUYER",
+    "alternateName": "RAJU AIRCOOL",
+    "description": "Buyer of old, used, damaged and non-working air conditioners in Mumbai. Doorstep pickup across Kurla East, Central Mumbai, Western Suburbs and extended Mumbai.",
+    "telephone": "+91-9137292443",
+    "email": "AIRCOOLRAJU9@GMAIL.COM",
+    "url": "https://www.acbuyer.in",
+    "priceRange": "₹₹",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "8th Floor, 816, Savera SRA CHS Ltd., S G Barve Marg, Kurla East, Nehru Nagar",
+      "addressLocality": "Mumbai",
+      "addressRegion": "Maharashtra",
+      "postalCode": "400024",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 19.0726,
+      "longitude": 72.8845
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "08:00",
+      "closes": "20:00"
+    },
+    "areaServed": [
+      { "@type": "Place", "name": "Kurla East, Mumbai" },
+      { "@type": "Place", "name": "Kurla West, Mumbai" },
+      { "@type": "Place", "name": "Sion, Mumbai" },
+      { "@type": "Place", "name": "Chembur, Mumbai" },
+      { "@type": "Place", "name": "Ghatkopar, Mumbai" },
+      { "@type": "Place", "name": "Bandra, Mumbai" },
+      { "@type": "Place", "name": "Andheri, Mumbai" },
+      { "@type": "Place", "name": "Powai, Mumbai" },
+      { "@type": "Place", "name": "Thane" },
+      { "@type": "Place", "name": "Navi Mumbai" }
+    ]
+  }
+  </script>
+
+  <!-- Service Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Old AC Buying and Scrap Purchasing",
+    "name": "Old AC Buyer in Mumbai – Doorstep Pickup",
+    "description": "We buy old, used, damaged and non-working split AC, window AC, inverter AC and commercial AC units across Mumbai with instant payment and doorstep pickup.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "RAJU ENTERPRISE & OLD AC BUYER",
+      "telephone": "+91-9137292443",
+      "url": "https://www.acbuyer.in"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Mumbai"
+    },
+    "availableChannel": {
+      "@type": "ServiceChannel",
+      "servicePhone": "+91-9137292443",
+      "serviceUrl": "https://www.acbuyer.in/#contact"
+    }
+  }
+  </script>
+
+  <!-- FAQ Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you buy non-working or damaged ACs in Mumbai?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We buy non-working, damaged and scrapped AC units across Mumbai, including split, window and inverter models, without requiring any repair."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is doorstep pickup available for old ACs in Kurla and nearby areas?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We offer doorstep pickup across Kurla East, Kurla West, Sion, Chembur, Ghatkopar, Bandra, Andheri, Powai, Thane and Navi Mumbai."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I get a price for my old AC?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Call or WhatsApp +91 91372 92443 with your AC type and condition. We inspect and offer a fair price, then arrange pickup and instant payment."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
